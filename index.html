@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ClientBoost AI</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Inter,Arial,sans-serif;background:#f5f7fb;color:#172033}
+nav{height:70px;background:#fff;border-bottom:1px solid #e8ebf2;display:flex;align-items:center;justify-content:space-between;padding:0 7%}
+.logo{font-weight:800;font-size:22px}.logo span{color:#6c5ce7}
+nav a{margin-left:24px;color:#566176;text-decoration:none}.btn{background:#6c5ce7;color:white;border:0;border-radius:10px;padding:12px 18px;font-weight:700;cursor:pointer}
+.hero{padding:80px 7%;text-align:center;background:linear-gradient(180deg,#fff,#f5f7fb)}
+.badge{display:inline-block;background:#eeeaff;color:#5d4bd6;padding:7px 12px;border-radius:999px;font-size:13px;font-weight:700}
+h1{font-size:52px;line-height:1.05;max-width:780px;margin:20px auto 16px}.hero p{max-width:650px;margin:0 auto 28px;color:#667085;font-size:18px}
+.section{padding:60px 7%}.section h2{text-align:center;font-size:34px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;max-width:1050px;margin:30px auto}
+.card{background:#fff;border:1px solid #e8ebf2;border-radius:18px;padding:26px;box-shadow:0 8px 25px #1720330a}.card h3{margin-top:0}.price{font-size:38px;font-weight:800}.muted{color:#667085}
+.app{max-width:1150px;margin:40px auto;background:#fff;border:1px solid #e8ebf2;border-radius:20px;overflow:hidden;display:grid;grid-template-columns:220px 1fr;box-shadow:0 15px 40px #17203312}
+.side{background:#151b2d;color:#fff;padding:25px}.side h3{margin-top:0}.side div{padding:12px 0;color:#b8bfd0}.main{padding:28px}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.stat{padding:18px;background:#f7f8fc;border-radius:14px}.stat b{font-size:26px;display:block;margin-top:5px}
+table{width:100%;border-collapse:collapse;margin-top:20px}th,td{text-align:left;padding:14px;border-bottom:1px solid #edf0f5}th{color:#667085;font-size:13px}
+.pill{padding:5px 9px;border-radius:999px;background:#fff2d9;color:#a46300;font-size:12px}
+footer{text-align:center;padding:40px;color:#7b8496}
+@media(max-width:800px){h1{font-size:38px}.cards,.stats{grid-template-columns:1fr}.app{grid-template-columns:1fr}.side{display:none}nav{padding:0 4%}nav a{display:none}}
+</style>
+</head>
+<body>
+<nav><div class="logo">ClientBoost <span>AI</span></div><div><a href="#features">Fonctionnalités</a><a href="#pricing">Tarifs</a><button class="btn" onclick="demo()">Essayer gratuitement</button></div></nav>
+
+<section class="hero">
+<span class="badge">SaaS pour petites entreprises</span>
+<h1>Faites revenir vos anciens clients.</h1>
+<p>ClientBoost AI identifie les clients inactifs et prépare des campagnes de relance personnalisées pour vous aider à créer davantage de rendez-vous.</p>
+<button class="btn" onclick="demo()">Créer mon compte gratuitement</button>
+</section>
+
+<section id="features" class="section">
+<h2>Tout ce qu'il faut pour relancer vos clients</h2>
+<div class="cards">
+<div class="card"><h3>👥 Clients inactifs</h3><p class="muted">Repérez rapidement les clients qui ne sont pas revenus depuis 30, 60 ou 90 jours.</p></div>
+<div class="card"><h3>🤖 Messages IA</h3><p class="muted">Préparez des messages personnalisés que vous pouvez vérifier avant de les envoyer.</p></div>
+<div class="card"><h3>📊 Statistiques</h3><p class="muted">Suivez les campagnes et mesurez les résultats obtenus.</p></div>
+</div>
+</section>
+
+<section class="section">
+<h2>Aperçu du tableau de bord</h2>
+<div class="app">
+<aside class="side"><h3>ClientBoost</h3><div>📊 Dashboard</div><div>👥 Clients</div><div>📩 Campagnes</div><div>⚙️ Paramètres</div></aside>
+<main class="main">
+<h2 style="text-align:left;margin-top:0">Bonjour 👋</h2>
+<div class="stats">
+<div class="stat"><span class="muted">Clients</span><b>842</b></div>
+<div class="stat"><span class="muted">À relancer</span><b>126</b></div>
+<div class="stat"><span class="muted">Campagnes</span><b>18</b></div>
+<div class="stat"><span class="muted">Retours</span><b>37</b></div>
+</div>
+<h3>Clients à relancer</h3>
+<table><tr><th>Client</th><th>Dernière visite</th><th>Statut</th></tr>
+<tr><td>Sarah M.</td><td>Il y a 67 jours</td><td><span class="pill">À relancer</span></td></tr>
+<tr><td>Adam K.</td><td>Il y a 74 jours</td><td><span class="pill">À relancer</span></td></tr>
+<tr><td>Emma R.</td><td>Il y a 92 jours</td><td><span class="pill">À relancer</span></td></tr>
+</table>
+</main></div>
+</section>
+
+<section id="pricing" class="section">
+<h2>Un prix simple pour commencer</h2>
+<div class="cards">
+<div class="card"><h3>Starter</h3><div class="price">$19<span style="font-size:15px">/mois</span></div><p class="muted">100 clients<br>Campagnes simples<br>Statistiques</p><button class="btn" onclick="demo()">Commencer</button></div>
+<div class="card" style="border:2px solid #6c5ce7"><h3>Pro ⭐</h3><div class="price">$49<span style="font-size:15px">/mois</span></div><p class="muted">1 000 clients<br>Messages IA<br>Campagnes avancées<br>Statistiques avancées</p><button class="btn" onclick="demo()">Commencer</button></div>
+<div class="card"><h3>Business</h3><div class="price">$99<span style="font-size:15px">/mois</span></div><p class="muted">Plusieurs équipes<br>Plusieurs établissements<br>Rapports avancés</p><button class="btn" onclick="demo()">Commencer</button></div>
+</div>
+</section>
+<footer>ClientBoost AI — Prototype MVP</footer>
+<script>
+function demo(){alert("Bienvenue sur le prototype ClientBoost AI !\\n\\nLa prochaine étape est de connecter une base de données, l'IA, les paiements et les services de messagerie.");}
+</script>
+</body>
+</html>
